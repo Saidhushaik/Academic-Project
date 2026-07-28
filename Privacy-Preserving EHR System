@@ -1,0 +1,110 @@
+# Privacy-Preserving Electronic Health Record (EHR) System 🏥
+
+## Overview
+A secure, cloud-based Electronic Health Record system designed to manage patient records while preserving data privacy and integrity. Built with a focus on HIPAA-aligned data governance, role-based access controls, and scalable backend architecture.
+
+---
+
+## 🎯 Problem Statement
+Healthcare organizations need secure, reliable systems to store and retrieve patient records while ensuring data privacy, compliance, and accessibility for authorized users only. This project addresses these challenges through modern cloud-native architecture and security best practices.
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Tools |
+|---|---|
+| Backend | ASP.NET Core (.NET), C# |
+| Frontend | React, HTML5, CSS3 |
+| Database | SQL Server, PostgreSQL |
+| Cloud | Microsoft Azure, AWS |
+| Authentication | Role-Based Access Control (RBAC) |
+| APIs | RESTful APIs |
+| DevOps | Git, CI/CD pipelines |
+
+---
+
+## ✨ Key Features
+
+- **Role-Based Access Control** — Patients, doctors, and admins have different access levels
+- **Data Encryption** — Sensitive patient data encrypted at rest and in transit
+- **Audit Logging** — All data access and modifications logged for compliance
+- **RESTful APIs** — Clean API design for integration with third-party systems
+- **Data Validation** — Input validation and sanitization at all entry points
+- **Cloud Deployment** — Deployed on Azure with scalable infrastructure
+- **HIPAA-Aligned** — Designed following healthcare data privacy best practices
+
+---
+
+## 🏗️ System Architecture
+
+```
+┌─────────────┐     ┌─────────────┐     ┌─────────────┐
+│   React     │────▶│  ASP.NET    │────▶│  SQL Server │
+│  Frontend   │     │  Core API   │     │  Database   │
+└─────────────┘     └─────────────┘     └─────────────┘
+                           │
+                    ┌─────────────┐
+                    │   Azure     │
+                    │   Cloud     │
+                    └─────────────┘
+```
+
+---
+
+## 🔐 Security Implementation
+
+- JWT-based authentication
+- Role-based authorization (Patient, Doctor, Admin, Nurse)
+- Data validation and input sanitization
+- Encrypted storage for sensitive fields
+- Secure API endpoints with HTTPS
+
+---
+
+## 📋 Core Modules
+
+| Module | Description |
+|---|---|
+| Patient Management | Create, update, view patient records |
+| Authentication | Secure login with role-based permissions |
+| Medical Records | Store and retrieve clinical data securely |
+| Audit Trail | Track all system access and changes |
+| Reporting | Generate reports for authorized personnel |
+
+---
+
+## 🚀 Setup & Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/Saidhushaik/Privacy-Preserving-EHR.git
+cd Privacy-Preserving-EHR
+
+# Backend setup
+cd backend
+dotnet restore
+dotnet run
+
+# Frontend setup
+cd frontend
+npm install
+npm start
+```
+
+---
+
+## 📚 Key Learnings
+
+- Designed scalable healthcare data systems with privacy-first architecture
+- Implemented RBAC for multi-role enterprise applications
+- Built secure REST APIs following industry best practices
+- Applied cloud deployment strategies on Azure
+
+---
+
+## 👤 Author
+
+**Saidhu Hussen Basha Shaik**
+- GitHub: [@Saidhushaik](https://github.com/Saidhushaik)
+- Email: hussenb.shaik@gmail.com
