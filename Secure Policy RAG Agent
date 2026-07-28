@@ -1,0 +1,109 @@
+# Secure Policy Document Q&A Agent 🤖
+
+## Overview
+An agentic AI system that enables intelligent agents to securely retrieve and answer questions from policy document corpora using Retrieval-Augmented Generation (RAG). Built with LangChain, LangGraph, and Python, this system combines the power of large language models with secure document governance.
+
+---
+
+## 🎯 Problem Statement
+Organizations manage large volumes of policy documents that are difficult to search and query manually. This system enables AI agents to answer natural language questions from these documents while enforcing access controls to ensure only authorized content is surfaced.
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Tools |
+|---|---|
+| Language | Python |
+| Agentic Framework | LangChain, LangGraph |
+| Vector Database | Vector embeddings & similarity search |
+| LLM Integration | GenAI APIs (OpenAI/Claude) |
+| Document Processing | PDF/text ingestion, chunking |
+| Security | Document-level access controls |
+
+---
+
+## ✨ Key Features
+
+- **Agentic RAG Pipeline** — AI agents autonomously retrieve and reason over documents
+- **Document Security** — Access governance ensures only authorized content is returned
+- **LangGraph Workflows** — Multi-step agent workflows with state management
+- **Vector Search** — Fast, accurate document retrieval using embeddings
+- **Hallucination Reduction** — Prompt engineering techniques minimize inaccurate responses
+- **Multi-document Support** — Handles large policy document corpora efficiently
+
+---
+
+## 🏗️ System Architecture
+
+```
+┌──────────────┐     ┌──────────────┐     ┌──────────────┐
+│   User       │────▶│  LangGraph   │────▶│  Vector DB   │
+│   Query      │     │  Agent       │     │  (Embeddings)│
+└──────────────┘     └──────────────┘     └──────────────┘
+                             │
+                    ┌──────────────┐
+                    │  GenAI LLM   │
+                    │  (Response)  │
+                    └──────────────┘
+```
+
+---
+
+## 🔄 RAG Pipeline
+
+1. **Document Ingestion** — Load and parse policy documents (PDF/text)
+2. **Chunking** — Split documents into optimal chunks for retrieval
+3. **Embedding** — Convert chunks to vector embeddings for similarity search
+4. **Indexing** — Store embeddings in vector database
+5. **Query Processing** — Convert user query to embedding
+6. **Retrieval** — Find most relevant document chunks
+7. **Access Control** — Filter results based on user authorization
+8. **Generation** — LLM generates accurate, grounded response
+9. **Validation** — Output validated for accuracy and compliance
+
+---
+
+## 🔐 Security Features
+
+- Document-level access control policies
+- User authorization checks before retrieval
+- Audit logging of all document access
+- Secure API key management
+- Content filtering for sensitive information
+
+---
+
+## 🚀 How to Run
+
+```bash
+# Clone the repository
+git clone https://github.com/Saidhushaik/Secure-Policy-RAG-Agent.git
+cd Secure-Policy-RAG-Agent
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Set environment variables
+export OPENAI_API_KEY=your_key_here
+
+# Run the agent
+python main.py
+```
+
+---
+
+## 📚 Key Learnings
+
+- Built end-to-end agentic AI systems using LangChain and LangGraph
+- Implemented RAG pipelines with document security and access governance
+- Applied prompt engineering techniques to optimize LLM accuracy
+- Designed multi-step agent workflows with state management
+
+---
+
+## 👤 Author
+
+**Saidhu Hussen Basha Shaik**
+- GitHub: [@Saidhushaik](https://github.com/Saidhushaik)
+- Email: hussenb.shaik@gmail.com
